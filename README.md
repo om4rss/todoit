@@ -2,6 +2,8 @@
 
 This is a simple and visually appealing to-do list application built with React. It allows users to add, view, and delete todo items, and includes a feature to save the list.
 
+Note: This project was vibe coded.
+
 ## Features
 
 - Add new todo items
